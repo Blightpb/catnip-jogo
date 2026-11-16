@@ -40,6 +40,9 @@ public class ServidorJogo {
         }
     }
 
+
+    /** Registro global e <b>thread-safe</b> das sessões ativas, */
+    // indexadas pelo ID, para que cada jogador retome a sua própria partida.
     private static final Map<String, Sessao> SESSOES = new ConcurrentHashMap<>();
 
     public static void main(String[] args) throws IOException {

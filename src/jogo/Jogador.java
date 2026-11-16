@@ -9,17 +9,18 @@ public class Jogador extends ElementoDoJogo {
     public static final double POSICAO_Y = 85.0;
 
     public Jogador() {
-        super(Partida.FAIXAS / 2, POSICAO_Y); // comeca na faixa do meio
+        super(Partida.FAIXAS / 2, POSICAO_Y);
     }
-
+    
+    
     public void moverParaEsquerda() {
-        if (getFaixa() > 0) {
-            setFaixa(getFaixa() - 1);
+        if (getFaixa() > 0) {     
         }
     }
 
+    /** Move o objeto uma faixa para a <b>direita</b>, se não estiver na última. */
     public void moverParaDireita() {
-        if (getFaixa() < Partida.FAIXAS - 1) {
+        if (getFaixa() < Partida.FAIXAS - 1) {  
             setFaixa(getFaixa() + 1);
         }
     }

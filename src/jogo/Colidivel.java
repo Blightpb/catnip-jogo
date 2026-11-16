@@ -6,5 +6,6 @@ package jogo;
  */
 public interface Colidivel {
 
+      /** Retorna <code>true</code> se este elemento colidiu com o elemento informado. */
     boolean colideCom(ElementoDoJogo outro);
 }

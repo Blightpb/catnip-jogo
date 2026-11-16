@@ -17,6 +17,8 @@ public abstract class ItemDaEstrada extends ElementoDoJogo {
         this.velocidadeBase = velocidadeBase;
     }
 
+    /** Atualiza a posição vertical do item,  */
+    //avançando conforme a velocidade base multiplicada pelo fator de velocidade.
     @Override
     public void atualizar(double fatorDeVelocidade) {
         setY(getY() + velocidadeBase * fatorDeVelocidade);
