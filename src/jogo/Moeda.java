@@ -18,7 +18,6 @@ public class Moeda extends ItemDaEstrada implements Coletavel {
     }
 
     @Override
-    /** Ao colidir com o jogador, soma o valor da moeda à partida e a consome. */
     public void aoColidirComJogador(Partida partida) {
         partida.somarMoedas(getValor());
         consumir();

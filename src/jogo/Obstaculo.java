@@ -12,7 +12,6 @@ public abstract class Obstaculo extends ItemDaEstrada {
     }
 
     @Override
-    /** Ao colidir com o jogador, encerra a partida. */
     public void aoColidirComJogador(Partida partida) {
         partida.encerrar();
     }

@@ -61,7 +61,6 @@ public class Placar implements Persistivel {
         return partidas;
     }
 
-    /** Salva o placar (total de moedas, recorde, rodada anterior e partidas) em arquivo, sem interromper o jogo se falhar. */
     @Override
     public synchronized void salvar() {
         Properties dados = new Properties();
@@ -76,7 +75,6 @@ public class Placar implements Persistivel {
         }
     }
 
-    /** Carrega o placar salvo em arquivo (se existir), sem interromper o jogo se a leitura falhar. */
     @Override
     public synchronized void carregar() {
         if (!Files.exists(arquivo)) {
@@ -94,7 +92,6 @@ public class Placar implements Persistivel {
         }
     }
 
-    /** Lê um valor inteiro das propriedades pela chave, retornando 0 se ausente ou inválido. */
     private int lerInteiro(Properties dados, String chave) {
         try {
             return Integer.parseInt(dados.getProperty(chave, "0"));

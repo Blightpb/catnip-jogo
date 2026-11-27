@@ -132,7 +132,6 @@ public class Partida {
         }
     }
 
-    /** Sorteia e cria um obstáculo (carro vermelho, azul ou roxo) na faixa informada. */
     private Obstaculo criarObstaculo(int faixa) {
         switch (sorteio.nextInt(3)) {
             case 0:
@@ -145,22 +144,6 @@ public class Partida {
     }
 
     /** Monta o estado atual em JSON para o navegador desenhar. */
-    /**
- * Serializa o estado atual da partida em uma string <b>JSON</b>, para ser
- * enviada ao cliente.
- * <p>O JSON gerado contém:</p>
- * <ul>
- *   <li><b>Jogador:</b> faixa atual e posição vertical (<code>jogadorY</code>);</li>
- *   <li><b>Partida:</b> estado, moedas da rodada, meta anterior e se ela foi superada
- *       (<code>superou</code>), além de <code>novoRecorde</code>;</li>
- *   <li><b>Placar:</b> total de moedas salvas, recorde, rodada anterior e número de partidas;</li>
- *   <li><b>Itens:</b> lista com o tipo, a faixa e a posição vertical de cada item na estrada.</li>
- * </ul>
- * <p>O método é <code>synchronized</code> para garantir que o estado
- * seja lido de forma consistente enquanto a partida é atualizada.</p>
- *
- * @return o estado da partida no formato JSON
- */
     public synchronized String paraJson() {
         StringBuilder sb = new StringBuilder();
         sb.append('{');
@@ -189,7 +172,6 @@ public class Partida {
         return sb.toString();
     }
 
-    /** Formata um número com uma casa decimal, usando ponto como separador (válido para JSON). */
     private String formatar(double valor) {
         return String.format(Locale.US, "%.1f", valor);
     }

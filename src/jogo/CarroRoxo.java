@@ -9,6 +9,6 @@ public class CarroRoxo extends Obstaculo {
 
     @Override
     public String getTipo() {
-        return "carroroxo";
+        return "carro";
     }
 }
